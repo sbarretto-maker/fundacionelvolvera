@@ -204,6 +204,7 @@ P["inicio"] = async () => {
   <section class="portada foto">
     <div class="portada-in">
       <div>
+        <img class="logo-portada" src="img/logo.png" alt="Fundación El Volverá, He Will Return" width="560" height="560">
         <h1>${t("hero_t")}<em>${t("hero_s")}</em></h1>
         <p>${t("hero_p")}</p>
         <div class="botones">

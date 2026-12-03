@@ -417,3 +417,8 @@ html[data-paleta=amarillo] .idioma,html[data-paleta=amarillo] .menu-btn{color:#8
 @media(prefers-reduced-motion:reduce){.visor.entra{animation:none}.lamina{transition:none}}
 @media(max-width:900px){.lamina{flex-basis:calc((100% - 18px) / 2)}.visor{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.lamina{flex-basis:78%}.r-ant{left:4px}.r-sig{right:4px}.visor-img{min-height:220px}}
+/* Logo en la portada */
+.logo-portada{display:block;width:clamp(150px,14vw,210px);height:auto;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fffaf0 0%,#f7ecd4 62%,#e9d3a4 100%);padding:8px;box-shadow:0 0 0 3px #fff8,0 18px 50px rgb(60 35 5 / .45);margin-bottom:22px}
+.portada.foto .portada-in{min-height:min(92vh,960px)}
+.marca img{width:56px;height:auto}
+@media(max-width:760px){.logo-portada{width:120px;margin:-40px 0 16px}}
