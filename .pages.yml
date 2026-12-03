@@ -40,7 +40,7 @@ content:
           - { name: titulo_en, label: Title (English), type: string }
           - { name: descripcion_es, label: Descripción (español), type: text }
           - { name: descripcion_en, label: Description (English), type: text }
-          - { name: enlace, label: Enlace (YouTube, Spotify, etc.), type: string }
+          - { name: enlace, label: Enlace (para videos pegue aquí el enlace de YouTube; se verá dentro de la página), type: string }
           - { name: archivo, label: Archivo (PDF o MP3), type: file }
   - name: actividades
     label: Actividades (foros, debates, estudios, eventos)

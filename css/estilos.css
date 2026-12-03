@@ -422,3 +422,5 @@ html[data-paleta=amarillo] .idioma,html[data-paleta=amarillo] .menu-btn{color:#8
 .portada.foto .portada-in{min-height:min(92vh,960px)}
 .marca img{width:56px;height:auto}
 @media(max-width:760px){.logo-portada{width:120px;margin:-40px 0 16px}}
+.media{background-size:cover;background-position:center}
+.media{background-color:#9a6612}

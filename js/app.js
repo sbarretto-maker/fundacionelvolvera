@@ -291,7 +291,7 @@ P["recursos"] = async () => {
     ${lista.length ? `<div class="rej">${lista.map(r=>{
       const id = ytId(r.enlace);
       const arch = url(r.archivo), enl = url(r.enlace);
-      const media = id ? `<button class="media" data-yt="${esc(id)}" aria-label="${t("abrir")}: ${L(r,"titulo")}"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#0008" stroke="currentColor" stroke-width="2"/><path d="M16 12v16l12-8z" fill="currentColor"/></svg></button>` : "";
+      const media = id ? `<button class="media" data-yt="${esc(id)}" style="background-image:linear-gradient(#0003,#0006),url(https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg)" aria-label="${t("abrir")}: ${L(r,"titulo")}"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#0008" stroke="currentColor" stroke-width="2"/><path d="M16 12v16l12-8z" fill="currentColor"/></svg></button>` : "";
       const audio = arch && /\.(mp3|m4a|ogg)$/i.test(arch) ? `<audio controls preload="none" src="${arch}" style="width:100%;margin-bottom:10px"></audio>` : "";
       const accion = arch ? `<a class="mas" href="${arch}" target="_blank" rel="noopener">${t("descargar")} →</a>` : enl ? `<a class="mas" href="${enl}" target="_blank" rel="noopener">${t("abrir")} →</a>` : `<span class="mas nota">${t("pronto")}</span>`;
       return `<article class="tar">${media}<span class="etq">${t("t_"+(TIPOS_REC.includes(r.tipo)?r.tipo:"video"))}</span><h3>${L(r,"titulo")}</h3><p>${L(r,"descripcion")}</p>${audio}${accion}</article>`;
