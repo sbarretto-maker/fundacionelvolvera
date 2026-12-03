@@ -10,6 +10,33 @@
    "archivo": ""
   },
   {
+   "tipo": "video",
+   "titulo_es": "Alabanza 1",
+   "titulo_en": "Worship song 1",
+   "descripcion_es": "Canción de alabanza. Pulse el video para escucharla aquí mismo.",
+   "descripcion_en": "Worship song. Press the video to listen right here.",
+   "enlace": "https://www.youtube.com/watch?v=HsSWKlFzGpM",
+   "archivo": ""
+  },
+  {
+   "tipo": "video",
+   "titulo_es": "Alabanza 2",
+   "titulo_en": "Worship song 2",
+   "descripcion_es": "Canción de alabanza. Pulse el video para escucharla aquí mismo.",
+   "descripcion_en": "Worship song. Press the video to listen right here.",
+   "enlace": "https://www.youtube.com/watch?v=F6pHDI3tKtY",
+   "archivo": ""
+  },
+  {
+   "tipo": "video",
+   "titulo_es": "Alabanza 3",
+   "titulo_en": "Worship song 3",
+   "descripcion_es": "Canción de alabanza. Pulse el video para escucharla aquí mismo.",
+   "descripcion_en": "Worship song. Press the video to listen right here.",
+   "enlace": "https://www.youtube.com/watch?v=rakGCgcmglo",
+   "archivo": ""
+  },
+  {
    "tipo": "podcast",
    "titulo_es": "Podcast El Volverá, episodio 1",
    "titulo_en": "El Volverá Podcast, episode 1",
